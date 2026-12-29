@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.log
+*.jsonl
+*.tmp
+.blackbox_state.json
+.memory_guard_state.json
+node_modules/
+dist/

@@ -1,0 +1,17 @@
+{
+  "context-diet-memory-guard": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "command": "node \"/path/to/context-diet/skills/context-diet/scripts/memory_guard_hook.mjs\" session-start",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "command": "node \"/path/to/context-diet/skills/context-diet/scripts/memory_guard_hook.mjs\" stop",
+        "timeout": 10
+      }
+    ]
+  }
+}
